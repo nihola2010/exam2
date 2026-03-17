@@ -1,0 +1,19 @@
+.not{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.nottag{
+    font-size: 100px;
+    font-weight: 500;
+    color: rgba(0, 0, 0, 1);
+    margin-bottom: 40px;
+}
+.nattag1{
+    font-size: 16px;
+    font-weight: 400;
+    color: rgba(0, 0, 0, 1);
+    line-height: 24px;
+    margin-bottom: 80px;
+}

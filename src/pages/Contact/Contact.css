@@ -1,0 +1,303 @@
+.wrapmain{
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    margin-bottom: 24px;
+}
+.piece{
+    width: 340px;
+    height: 457px;
+   border-radius: 4px;
+   border: 1px solid #0000000D ;
+box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+padding: 40px 35px;
+}
+.html1{
+    font-size: 16px;
+    font-weight: 500;
+    color: #000000;
+    line-height: 24px;
+}
+.html2{
+    font-size: 14px;
+    font-weight: 400;
+    color: #000000;
+    line-height: 21px;
+    margin-bottom: 16px;
+}
+
+
+
+
+
+
+/* input */
+.wrapinput1{
+    display: flex;
+    margin-bottom: 32px;
+    gap: 16px;
+    flex-wrap: wrap; 
+}
+.piece2{
+    max-width: 800px;
+    height: 457px;
+    border: 1px solid #0000000D;
+    border-radius: 4px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+    padding: 40px 31px;
+
+}
+.importcontact{
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    flex-wrap: wrap; 
+}
+.form1 input{
+     padding: 13px 16px;
+    border-radius: 4px;
+    background-color: #F5F5F5;
+    border: none;
+    font-size: 16px;
+    font-weight: 400;
+    color: black;
+}
+.redbtn{
+    background-color: rgba(219, 68, 68, 1);
+    color: white;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 24px;
+    border: none;
+    margin-left: 25px;
+    padding: 16px 48px;
+    border-radius: 4px;
+    margin-top: 10px;
+}
+
+
+
+
+
+
+
+@media (min-width:330px) and (max-width:480px){
+   .piece{
+    width: 300px;
+    height: 350px;
+   border-radius: 4px;
+   border: 1px solid #0000000D ;
+box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+margin-top: 0px;
+padding: 30px;
+}
+.piece2{
+    max-width: 300px;
+    height: 250px;
+    border: 1px solid #0000000D;
+    border-radius: 4px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+    padding: 40px 31px;
+
+}
+
+}
+/* sdfdsffds */
+@media (min-width:300px) and (max-width:480px){
+   .piece{
+    width: 300px;
+    height: 350px;
+   border-radius: 4px;
+   border: 1px solid #0000000D ;
+box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+margin-top: 0px;
+padding: 30px;
+}
+.piece2{
+   max-width: 500px;
+    height: 250px;
+    border: 1px solid #0000000D;
+    border-radius: 4px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+    padding: 0px;
+
+}
+.wrapinput1{
+    flex-direction: column;
+}
+
+.piece2{
+    width: 100%;
+    height: auto;
+    padding: 20px;
+}
+
+.redbtn{
+    width: 100%;
+    margin-left: 0;
+}
+}
+/* wwqd */
+@media (max-width:480px){
+    .piece2{
+    max-width: 800px;
+    height: 250px;
+    border: 1px solid #0000000D;
+    border-radius: 4px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+    padding: 40px 31px;
+    flex-direction: column;
+}
+.piece2{
+    max-width: 400px;
+    height: 350px;
+    border: 1px solid #0000000D;
+    border-radius: 4px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+    padding: 40px 31px;
+
+}
+
+}
+@media (min-width: 401px) and (max-width: 480px) {
+
+  .importcontact {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .piece {
+    width: 90%;
+    height: auto;
+    padding: 25px;
+  }
+
+  .piece2 {
+    width: 90%;
+    height: auto;
+    padding: 25px;
+  }
+
+  .wrapinput1 {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .form1 input {
+    width: 100%;
+  }
+
+  .form1 input[type="text"] {
+    margin-top: 10px;
+  }
+
+  .redbtn {
+    width: 100%;
+    margin-left: 0;
+    padding: 14px;
+  }
+}
+
+
+@media (min-width: 440px) and (max-width: 480px) {
+
+  .importcontact {
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+  }
+
+  .piece {
+    width: 85%;
+    height: auto;
+    padding: 30px;
+  }
+
+  .piece2 {
+    width: 85%;
+    height: auto;
+    padding: 30px;
+  }
+
+  .wrapinput1 {
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .form1 input {
+    width: 100%;
+    font-size: 15px;
+  }
+
+  .redbtn {
+    width: 100%;
+    margin-left: 0;
+    padding: 15px;
+    font-size: 15px;
+  }
+
+  .html1 {
+    font-size: 17px;
+  }
+
+  .html2 {
+    font-size: 14px;
+  }
+}
+@media (min-width: 440px) and (max-width: 480px) {
+
+  .Footer {
+    flex-wrap: wrap;
+    padding: 50px 25px;
+    gap: 35px;
+    justify-content: space-between;
+  }
+
+  .Footer > div {
+    width: 48%;
+  }
+
+  /* 2 ta column chiqadi */
+  .Footer > div:nth-child(1) {
+    width: 100%;
+  }
+
+  .button3 {
+    width: 100%;
+    justify-content: space-between;
+    padding: 10px 12px;
+  }
+
+  .font {
+    font-size: 22px;
+  }
+
+  .font1 {
+    font-size: 18px;
+  }
+
+  .font2 {
+    font-size: 14px;
+  }
+
+  .font3 {
+    font-size: 14px;
+  }
+
+  .skaner {
+    gap: 10px;
+  }
+
+  .skaner img {
+    max-width: 100%;
+  }
+
+  .ikons {
+    gap: 18px;
+  }
+
+  .ikons div svg {
+    font-size: 24px;
+  }
+}

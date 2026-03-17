@@ -1,0 +1,192 @@
+.button3{
+    display: flex;
+    align-items: center;
+    border: 1px solid #FAFAFA;
+    border-radius: 4px;
+    background-color: #000000;
+    margin-top: 16px;
+}
+.Footer{
+     background-color: #000000; 
+    width: 100%;
+    margin-top: 140px;
+    display: flex;
+    gap: 87px;
+    padding: 80px 130px;
+}
+.skaner{
+    display: flex;
+    align-items: center;
+}
+.ikons{
+    display: flex;
+    gap: 24px;
+    margin-top: 24px;
+}
+.font1{
+    font-size: 20px;
+    font-weight: 500;
+     color: #FFFFFF;
+    margin-bottom: 24px;
+}
+.font{
+    font-size: 24px;
+    font-weight: 700;
+     font-weight: 500;
+    color: #FFFFFF;
+}
+.font2{
+    font-size: 16px;
+    font-weight: 400;
+    color: #FFFFFF;
+    margin-top: 16px;
+}
+.font3{
+    font-size: 16px;
+    font-weight: 400;
+    color: #FAFAFA;
+}
+
+
+
+
+
+
+
+
+
+@media (max-width: 450px) {
+  .Footer {
+    flex-wrap: wrap;
+    padding: 40px 20px;
+    gap: 40px;
+  }
+
+  .Footer > div {
+    width: 100%;
+  }
+
+  .skaner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .ikons {
+    gap: 16px;
+  }
+}
+
+
+
+@media (max-width: 350px) {
+  .Footer {
+    padding: 30px 15px;
+    gap: 30px;
+  }
+
+  .font {
+    font-size: 20px;
+  }
+
+  .font1 {
+    font-size: 18px;
+  }
+
+  .font2 {
+    font-size: 14px;
+  }
+
+  .font3 {
+    font-size: 14px;
+  }
+
+  .ikons div svg {
+    font-size: 22px 
+  }
+}
+@media (max-width: 330px) {
+  .Footer {
+    padding: 20px 10px;
+    gap: 25px;
+  }
+
+  .font {
+    font-size: 18px;
+  }
+
+  .font1 {
+    font-size: 16px;
+  }
+
+  .font2 {
+    font-size: 13px;
+  }
+
+  .button3 {
+    width: 100%;
+    justify-content: space-between;
+    padding: 8px 10px;
+  }
+
+  .button3 p {
+    font-size: 13px;
+  }
+}
+
+@media (min-width: 440px) and (max-width: 480px) {
+
+  .Footer {
+    flex-wrap: wrap;
+    padding: 50px 25px;
+    gap: 35px;
+    justify-content: space-between;
+  }
+
+  .Footer > div {
+    width: 48%;
+  }
+
+  /* 2 ta column chiqadi */
+  .Footer > div:nth-child(1) {
+    width: 100%;
+  }
+
+  .button3 {
+    width: 100%;
+    justify-content: space-between;
+    padding: 10px 12px;
+  }
+
+  .font {
+    font-size: 22px;
+  }
+
+  .font1 {
+    font-size: 18px;
+  }
+
+  .font2 {
+    font-size: 14px;
+  }
+
+  .font3 {
+    font-size: 14px;
+  }
+
+  .skaner {
+    gap: 10px;
+  }
+
+  .skaner img {
+    max-width: 100%;
+  }
+
+  .ikons {
+    gap: 18px;
+  }
+
+  .ikons div svg {
+    font-size: 24px;
+  }
+}
